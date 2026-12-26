@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó" width="100%">
 </picture>
 
-[Tiếng Việt](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.vi.md) · [Website](https://codewebkhongkho.com/en) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [Email](mailto:nguyentientai10@gmail.com)
+[Tiếng Việt](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.vi.md) · [Website](https://codewebkhongkho.com/en) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
 
 I am a full-stack engineer based in Nha Trang, Vietnam, building web products since 2021. I run Code Web Không Khó, where I build software for clients with my own dev team and teach programming one to one.
 
@@ -74,4 +74,4 @@ Education: Information Technology, Nha Trang University.
 - **Your organization needs technical advice:** [describe the problem on the contact page](https://codewebkhongkho.com/en/contact).
 - **You want to learn:** [see how 1:1 mentoring works](https://codewebkhongkho.com/en/mentoring).
 
-Elsewhere: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (public guide to the 21-step process) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Zalo](https://zalo.me/0798805741)
+Elsewhere: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (public guide to the 21-step process) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [Zalo](https://zalo.me/0798805741)

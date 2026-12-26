@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó" width="100%">
 </picture>
 
-[English](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.md) · [Website](https://codewebkhongkho.com/vi) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [Email](mailto:nguyentientai10@gmail.com)
+[English](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.md) · [Website](https://codewebkhongkho.com/vi) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
 
 Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình điều hành Code Web Không Khó: cùng đội dev riêng nhận làm phần mềm cho khách, và kèm lập trình 1:1.
 
@@ -74,4 +74,4 @@ Học vấn: Công nghệ Thông tin, Đại học Nha Trang.
 - **Tổ chức của bạn cần tư vấn:** [để lại vấn đề đang gặp ở trang liên hệ](https://codewebkhongkho.com/vi/contact).
 - **Bạn muốn học:** [nhắn Zalo cho mình](https://zalo.me/0798805741), nói qua bạn đã biết gì và muốn làm sản phẩm nào.
 
-Kênh khác: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (quy trình 21 bước, xem công khai) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Cách mình kèm 1:1](https://codewebkhongkho.com/vi/mentoring)
+Kênh khác: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (quy trình 21 bước, xem công khai) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [Cách mình kèm 1:1](https://codewebkhongkho.com/vi/mentoring)
