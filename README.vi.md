@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-name-vi-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-name-vi-still-dark.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-name-vi-still-light.webp">
-  <img src="assets/header-name-vi-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Bên dưới tên, từng dòng code React biến thành chính bảng Trello mà nó dựng nên, rồi thẻ Dự án của bạn được kéo sang cột Đang xây dựng." width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-lms-vi-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-lms-vi-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-lms-vi-still-light.webp">
+  <img src="assets/header-lms-vi-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Bên dưới tên là hệ thống LMS Code Web Không Khó đang chạy: con trỏ kéo một thẻ sang cột Hoàn thành, mở quy trình 21 bước rồi hỏi trợ lý AI." width="100%">
 </picture>
 
 [English](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.md) · [Website](https://codewebkhongkho.com/vi) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
