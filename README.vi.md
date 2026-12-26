@@ -1,11 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-map-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-map-still-dark.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-map-still-light.webp">
-  <img src="assets/header-map-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Phía sau tên là vịnh Nha Trang, sóng vỗ vào bờ và đường phố trong thành phố." width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-build-vi-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-build-vi-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-build-vi-still-light.webp">
+  <img src="assets/header-build-vi-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Phía sau tên, từng dòng code React biến thành chính bảng Trello mà nó dựng nên, rồi thẻ Dự án của bạn được kéo sang cột Đang xây dựng." width="100%">
 </picture>
-
-<sub>Nha Trang, dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
 
 [English](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.md) · [Website](https://codewebkhongkho.com/vi) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
 
@@ -74,5 +72,3 @@ Học vấn: Công nghệ Thông tin, Đại học Nha Trang.
 - **Bạn muốn học:** [nhắn Zalo cho mình](https://zalo.me/0798805741), nói qua bạn đã biết gì và muốn làm sản phẩm nào.
 
 Kênh khác: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (quy trình 21 bước, xem công khai) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [Cách mình kèm 1:1](https://codewebkhongkho.com/vi/mentoring)
-
-<sub>Dữ liệu độ cao ở ảnh đầu trang: Mapzen Terrain Tiles; SRTM và GMTED2010 của U.S. Geological Survey; ETOPO1 của NOAA.</sub>
