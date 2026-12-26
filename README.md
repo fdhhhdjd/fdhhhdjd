@@ -49,13 +49,13 @@ Also worth a look:
 ## Selected experience
 
 - **Code Web Không Khó**, Founder & Tech Lead (current). The work described above.
-- **WidoSoft**, Software Engineer.
+- **WidoSoft**, Software Engineer (Jan 2021 – May 2024).
   - LMS: wrote the authentication and class management modules in both Go and Node.js to compare performance, then chose Go.
   - Bilevel Billiards: turn handling and real-time scoring.
   - Also an AI image generation app on ComfyUI and microservices for an e-learning platform.
 - **The Moshav Farm**, Tech Lead, freelance (Nov 2023 – Feb 2024). Led a team of four building a Zalo Mini App with React, Node.js and Airtable.
-- **Yandex Cloud**, Full-Stack Software Engineer, freelance (2023). Worked on three web projects with Nuxt.js, including one for Unilever, from Figma designs to API optimization.
-- **Let's Code**, Programming Teacher. Taught more than 100 students aged 6 to 18.
+- **Yandex Cloud**, Full-Stack Software Engineer, freelance (May 2023 – Dec 2023). Worked on three web projects with Nuxt.js, including one for Unilever, from Figma designs to API optimization.
+- **Let's Code**, Programming Teacher (Oct 2022 – Aug 2024). Taught more than 100 students aged 6 to 18.
 
 Education: Information Technology, Nha Trang University.
 

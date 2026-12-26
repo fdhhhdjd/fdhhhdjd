@@ -49,13 +49,13 @@ Các repo mình dùng để dạy, xếp theo số sao.
 ## Kinh nghiệm
 
 - **Code Web Không Khó**, Founder & Tech Lead (hiện tại). Các việc ở trên.
-- **WidoSoft**, Software Engineer.
+- **WidoSoft**, Software Engineer (01/2021 – 05/2024).
   - LMS: viết phần đăng nhập và quản lý lớp bằng cả Go lẫn Node.js để so hiệu năng, rồi chọn Go.
   - Bilevel Billiards: xử lý lượt chơi và tính điểm theo thời gian thực.
   - Ngoài ra có ứng dụng tạo ảnh AI trên nền ComfyUI và các microservice cho nền tảng học trực tuyến.
 - **The Moshav Farm**, Tech Lead, freelance (11/2023 – 02/2024). Dẫn nhóm 4 người làm Zalo Mini App bằng React, Node.js và Airtable.
-- **Yandex Cloud**, Full-Stack Software Engineer, freelance (2023). Tham gia 3 dự án web bằng Nuxt.js, trong đó có dự án cho Unilever, từ dựng giao diện theo Figma tới tối ưu API.
-- **Let's Code**, giáo viên lập trình. Dạy hơn 100 học viên từ 6 đến 18 tuổi.
+- **Yandex Cloud**, Full-Stack Software Engineer, freelance (05/2023 – 12/2023). Tham gia 3 dự án web bằng Nuxt.js, trong đó có dự án cho Unilever, từ dựng giao diện theo Figma tới tối ưu API.
+- **Let's Code**, giáo viên lập trình (10/2022 – 08/2024). Dạy hơn 100 học viên từ 6 đến 18 tuổi.
 
 Học vấn: Công nghệ Thông tin, Đại học Nha Trang.
 
