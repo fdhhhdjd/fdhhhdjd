@@ -53,7 +53,7 @@ Các repo mình dùng để dạy, xếp theo số sao.
   - Bilevel Billiards: xử lý lượt chơi và tính điểm theo thời gian thực.
   - Ngoài ra có ứng dụng tạo ảnh AI trên nền ComfyUI và các microservice cho nền tảng học trực tuyến.
 - **The Moshav Farm**, Tech Lead, freelance (11/2023 – 02/2024). Dẫn nhóm 4 người làm Zalo Mini App bằng React, Node.js và Airtable.
-- **Yandex Cloud**, Full-Stack Software Engineer, freelance (2023). Tham gia 3 dự án web bằng Nuxt.js, từ dựng giao diện theo Figma tới tối ưu API.
+- **Yandex Cloud**, Full-Stack Software Engineer, freelance (2023). Tham gia 3 dự án web bằng Nuxt.js, trong đó có dự án cho Unilever, từ dựng giao diện theo Figma tới tối ưu API.
 - **Let's Code**, giáo viên lập trình. Dạy hơn 100 học viên từ 6 đến 18 tuổi.
 
 Học vấn: Công nghệ Thông tin, Đại học Nha Trang.
