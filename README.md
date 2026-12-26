@@ -15,7 +15,7 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/scene-en-dark.svg">
-  <img src="assets/scene-en-light.svg" alt="Four small robots named Claude, Cursor, Codex and Antigravity walk the 21-step process of Code Web Không Khó, from requirements to handover." width="100%">
+  <img src="assets/scene-en-light.svg" alt="The logos of Claude, Cursor, Codex and Antigravity walk the 21-step process of Code Web Không Khó, from requirements to handover." width="100%">
 </picture>
 
 ## Currently building

@@ -15,7 +15,7 @@ Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/scene-vi-dark.svg">
-  <img src="assets/scene-vi-light.svg" alt="Bốn robot nhỏ tên Claude, Cursor, Codex và Antigravity đi qua quy trình 21 bước của Code Web Không Khó, từ chốt yêu cầu đến bàn giao." width="100%">
+  <img src="assets/scene-vi-light.svg" alt="Logo của Claude, Cursor, Codex và Antigravity đi qua quy trình 21 bước của Code Web Không Khó, từ chốt yêu cầu đến bàn giao." width="100%">
 </picture>
 
 ## Đang xây dựng
