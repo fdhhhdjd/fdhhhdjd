@@ -7,11 +7,6 @@
 
 I am a full-stack engineer based in Nha Trang, Vietnam, building web products since 2021. I run Code Web Không Khó, where I build software for clients with my own dev team and teach programming one to one.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" alt="GitHub contributions by week since 2021. 2021: 353, 2022: 1,600, 2023: 1,864, 2024: 1,841, 2025: 860, 2026: 2,596 up to 26 December." width="100%">
-</picture>
-
 ## What I do
 
 - **Client projects.** My team builds AI web and mobile apps, computer vision and recognition systems, and enterprise chatbots for companies and individuals.
