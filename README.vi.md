@@ -1,7 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó" width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-map-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-map-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-map-still-light.webp">
+  <img src="assets/header-map-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Phía sau tên là vịnh Nha Trang, sóng vỗ vào bờ và đường phố trong thành phố." width="100%">
 </picture>
+
+<sub>Nha Trang, dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
 
 [English](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.md) · [Website](https://codewebkhongkho.com/vi) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
 
@@ -15,10 +19,10 @@ Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình
 
 <a href="https://lms-codewebkhongkho.com/pricing">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-scene-vi-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-scene-vi-dark-still.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-scene-vi-light-still.webp">
-  <img src="assets/lms-scene-vi-light.svg" alt="Claude, Codex, Cursor và Antigravity đang làm việc ngay trong LMS của Code Web Không Khó, theo quy trình 21 bước. Codex xong Bước 10, Cursor muốn bỏ qua Bước 12, Antigravity kéo lại: thầy bảo đủ bảy tầng, không né được đâu." width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-21-steps-vi-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-21-steps-vi-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-21-steps-vi-light-still.webp">
+  <img src="assets/lms-21-steps-vi-light.svg" alt="Claude, Codex, Cursor và Antigravity cùng đi hết quy trình 21 bước ngay trong LMS của Code Web Không Khó, từ chuẩn bị yêu cầu tới bàn giao, xong bước nào tick bước đó. Bấm để xem bảng giá." width="100%">
 </picture>
 </a>
 
@@ -34,16 +38,7 @@ Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình
 
 ## Mã nguồn mở
 
-Các repo mình dùng để dạy, xếp theo số sao.
-
-- **[Class_Docker_Systems](https://github.com/fdhhhdjd/Class_Docker_Systems)** · 280+ sao<br>13 bài Docker: Dockerfile, Compose, database, Nginx, Kafka, Kong, Prometheus
-- **[Class-AI-Agent](https://github.com/fdhhhdjd/Class-AI-Agent)** · 270+ sao<br>Bộ cấu hình Claude Code chép vào dự án: 10 agent, 9 lệnh, 13 rule, 5 skill
-- **[Class_RabbitMQ](https://github.com/fdhhhdjd/Class_RabbitMQ)** · 160+ sao<br>17 ví dụ Node.js: pub/sub, topic, RPC, dead-letter, hẹn giờ, ưu tiên, stream
-- **[Class-Payment-MOMO](https://github.com/fdhhhdjd/Class-Payment-MOMO)** · 120+ sao<br>Demo thanh toán MoMo sandbox bằng Node.js: ký HMAC, chuyển hướng, trang kết quả
-- **[Class_CI-CD](https://github.com/fdhhhdjd/Class_CI-CD)** · 115+ sao<br>GitHub Actions build image, đẩy Docker Hub, deploy VPS, báo kết quả qua Telegram
-- **[Class_Redis](https://github.com/fdhhhdjd/Class_Redis)** · 60+ sao<br>Redis với Node.js: cache, lock, giới hạn request, Bloom filter, Top-K, cluster 6 node
-
-Đáng xem thêm:
+Mình chia sẻ lại những gì đang dạy. Xem [các repo nhiều sao nhất](https://github.com/fdhhhdjd?tab=repositories&q=&type=source&sort=stargazers), ngoài ra có:
 
 - **[MCP-STARTER-KIT](https://github.com/fdhhhdjd/MCP-STARTER-KIT)**<br>Bộ khởi tạo MCP server TypeScript: HTTP và stdio, API key, OAuth PKCE, skill
 - **[Go_Secure_Auth_Pro](https://github.com/fdhhhdjd/Go_Secure_Auth_Pro)**<br>Dịch vụ xác thực Go/Gin: JWT, OTP, đăng nhập mạng xã hội, Redis, RabbitMQ, Swagger
@@ -79,3 +74,5 @@ Học vấn: Công nghệ Thông tin, Đại học Nha Trang.
 - **Bạn muốn học:** [nhắn Zalo cho mình](https://zalo.me/0798805741), nói qua bạn đã biết gì và muốn làm sản phẩm nào.
 
 Kênh khác: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (quy trình 21 bước, xem công khai) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [Cách mình kèm 1:1](https://codewebkhongkho.com/vi/mentoring)
+
+<sub>Dữ liệu độ cao ở ảnh đầu trang: Mapzen Terrain Tiles; SRTM và GMTED2010 của U.S. Geological Survey; ETOPO1 của NOAA.</sub>

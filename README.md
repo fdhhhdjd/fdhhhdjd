@@ -1,7 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó" width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-map-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-map-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-map-still-light.webp">
+  <img src="assets/header-map-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Behind the name: Nha Trang bay, with waves rolling in and the streets of the city." width="100%">
 </picture>
+
+<sub>Nha Trang, map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
 
 [Tiếng Việt](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.vi.md) · [Website](https://codewebkhongkho.com/en) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
 
@@ -15,10 +19,10 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 
 <a href="https://lms-codewebkhongkho.com/pricing">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-scene-en-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-scene-en-dark-still.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-scene-en-light-still.webp">
-  <img src="assets/lms-scene-en-light.svg" alt="Claude, Codex, Cursor and Antigravity at work inside the Code Web Không Khó LMS, on the 21-step process. Codex finishes step 10, Cursor wants to skip step 12, and Antigravity pulls it back: all seven layers, Teacher Tài's rule." width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-21-steps-en-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-21-steps-en-dark-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-21-steps-en-light-still.webp">
+  <img src="assets/lms-21-steps-en-light.svg" alt="Claude, Codex, Cursor and Antigravity take a project through all 21 steps of the process inside the Code Web Không Khó LMS, from requirements to handover, ticking each step as they go. Click to see the pricing page." width="100%">
 </picture>
 </a>
 
@@ -34,16 +38,7 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 
 ## Open source
 
-Teaching repositories, most starred first.
-
-- **[Class_Docker_Systems](https://github.com/fdhhhdjd/Class_Docker_Systems)** · 280+ stars<br>13 Docker lessons: Dockerfile, Compose, databases, Nginx, Kafka, Kong, Prometheus
-- **[Class-AI-Agent](https://github.com/fdhhhdjd/Class-AI-Agent)** · 270+ stars<br>Claude Code setup to copy into a project: 10 agents, 9 commands, 13 rules, 5 skills
-- **[Class_RabbitMQ](https://github.com/fdhhhdjd/Class_RabbitMQ)** · 160+ stars<br>17 Node.js examples: pub/sub, topics, RPC, dead-letter, delayed, priority, streams
-- **[Class-Payment-MOMO](https://github.com/fdhhhdjd/Class-Payment-MOMO)** · 120+ stars<br>MoMo sandbox checkout demo in Node.js: HMAC-signed order, redirect and return page
-- **[Class_CI-CD](https://github.com/fdhhhdjd/Class_CI-CD)** · 115+ stars<br>GitHub Actions to Docker Hub to a self-hosted VPS runner, with Telegram notices
-- **[Class_Redis](https://github.com/fdhhhdjd/Class_Redis)** · 60+ stars<br>Redis with Node.js: caching, locks, rate limits, Bloom filter, Top-K, 6-node cluster
-
-Also worth a look:
+I share what I teach. See [the most starred repositories](https://github.com/fdhhhdjd?tab=repositories&q=&type=source&sort=stargazers); these are also worth a look:
 
 - **[MCP-STARTER-KIT](https://github.com/fdhhhdjd/MCP-STARTER-KIT)**<br>TypeScript starter for MCP servers: HTTP and stdio, API-key auth, OAuth PKCE, skills
 - **[Go_Secure_Auth_Pro](https://github.com/fdhhhdjd/Go_Secure_Auth_Pro)**<br>Go and Gin auth service: JWT, OTP, social login, Redis, RabbitMQ, Swagger docs
@@ -79,3 +74,5 @@ Education: Information Technology, Nha Trang University.
 - **You want to learn:** [see how 1:1 mentoring works](https://codewebkhongkho.com/en/mentoring).
 
 Elsewhere: [Agent Hub](https://codewebkhongkho-ai.netlify.app) (public guide to the 21-step process) · [YouTube](https://www.youtube.com/@codewebkhongkho) · [Zalo](https://zalo.me/0798805741)
+
+<sub>Header elevation data: Mapzen Terrain Tiles; SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1, NOAA.</sub>
