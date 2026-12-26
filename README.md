@@ -18,6 +18,11 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 - **Technical advisory.** I advise organizations on technical solutions and software projects.
 - **1:1 mentoring.** Learners build their own product with Claude Code and AI agents, following a 21-step process. Sessions are online over Google Meet.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scene-en-dark.svg">
+  <img src="assets/scene-en-light.svg" alt="Four small robots named Claude, Cursor, Codex and Antigravity walk the 21-step process of Code Web Không Khó, from requirements to handover." width="100%">
+</picture>
+
 ## Currently building
 
 **The Code Web Không Khó LMS**, the platform my class runs on. I built it and I operate it. It includes a RAG assistant, plus MCP servers that let AI agents work with the platform.
