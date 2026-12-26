@@ -7,6 +7,11 @@
 
 Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình điều hành Code Web Không Khó: cùng đội dev riêng nhận làm phần mềm cho khách, và kèm lập trình 1:1.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" alt="Đóng góp trên GitHub theo tuần từ 2021. 2021: 353, 2022: 1.600, 2023: 1.864, 2024: 1.841, 2025: 860, 2026: 2.596 tính đến 26/12." width="100%">
+</picture>
+
 ## Mình làm gì
 
 - **Nhận dự án.** Đội mình làm web, app có AI, hệ thống thị giác máy tính và nhận diện, chatbot cho doanh nghiệp. Khách là công ty hoặc cá nhân.
