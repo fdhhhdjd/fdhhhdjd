@@ -23,8 +23,9 @@ Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình
 **LMS của Code Web Không Khó**, nền tảng lớp mình đang dùng, do mình xây và vận hành. Hệ thống có trợ lý AI dùng RAG và các MCP server để AI Agent làm việc được với nền tảng.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-architecture-dark.svg">
-  <img src="assets/lms-architecture-light.svg" alt="Kiến trúc LMS: trình duyệt và AI Agent đi qua Nginx tới web React, API Go và Gin, và các MCP server. API dùng trợ lý RAG, PostgreSQL, Redis và MinIO. Tất cả chạy trong Docker." width="840">
+  <source media="(max-width: 600px)" srcset="assets/system-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
+  <img src="assets/system-light.svg" alt="Kiến trúc LMS: trình duyệt và AI Agent đi qua Nginx tới web React, API Go và Gin, và các MCP server. API dùng trợ lý RAG, PostgreSQL, Redis và MinIO. Tất cả chạy trong Docker." width="100%">
 </picture>
 
 ## Mã nguồn mở

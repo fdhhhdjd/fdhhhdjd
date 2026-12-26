@@ -23,8 +23,9 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 **The Code Web Không Khó LMS**, the platform my class runs on. I built it and I operate it. It includes a RAG assistant, plus MCP servers that let AI agents work with the platform.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lms-architecture-dark.svg">
-  <img src="assets/lms-architecture-light.svg" alt="LMS architecture: browsers and AI agents enter through Nginx, which routes to the React web app, the Go and Gin API and the MCP servers. The API uses the RAG assistant, PostgreSQL, Redis and MinIO. Everything runs in Docker." width="840">
+  <source media="(max-width: 600px)" srcset="assets/system-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
+  <img src="assets/system-light.svg" alt="LMS architecture: browsers and AI agents enter through Nginx, which routes to the React web app, the Go and Gin API and the MCP servers. The API uses the RAG assistant, PostgreSQL, Redis and MinIO. Everything runs in Docker." width="100%">
 </picture>
 
 ## Open source
