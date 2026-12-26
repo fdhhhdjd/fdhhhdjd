@@ -13,12 +13,14 @@ Mình là kỹ sư Full-Stack ở Nha Trang, làm nghề từ 2021. Hiện mình
 - **Tư vấn kỹ thuật.** Mình tư vấn giải pháp kỹ thuật và dự án phần mềm cho các tổ chức.
 - **Kèm 1:1.** Bạn tự làm sản phẩm của mình với Claude Code và AI Agent theo quy trình 21 bước, học online qua Google Meet. Đây là lớp cá nhân mình trực tiếp kèm, không phải trung tâm.
 
+<a href="https://lms-codewebkhongkho.com/pricing">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-scene-vi-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/lms-scene-vi-dark-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-scene-vi-light-still.webp">
   <img src="assets/lms-scene-vi-light.svg" alt="Claude, Codex, Cursor và Antigravity đang làm việc ngay trong LMS của Code Web Không Khó, theo quy trình 21 bước. Codex xong Bước 10, Cursor muốn bỏ qua Bước 12, Antigravity kéo lại: thầy bảo đủ bảy tầng, không né được đâu." width="100%">
 </picture>
+</a>
 
 ## Đang xây dựng
 

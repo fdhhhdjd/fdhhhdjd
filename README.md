@@ -13,12 +13,14 @@ I am a full-stack engineer based in Nha Trang, Vietnam, building web products si
 - **Technical advisory.** I advise organizations on technical solutions and software projects.
 - **1:1 mentoring.** Learners build their own product with Claude Code and AI agents, following a 21-step process. Sessions are online over Google Meet.
 
+<a href="https://lms-codewebkhongkho.com/pricing">
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/lms-scene-en-dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/lms-scene-en-dark-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/lms-scene-en-light-still.webp">
   <img src="assets/lms-scene-en-light.svg" alt="Claude, Codex, Cursor and Antigravity at work inside the Code Web Không Khó LMS, on the 21-step process. Codex finishes step 10, Cursor wants to skip step 12, and Antigravity pulls it back: all seven layers, Teacher Tài's rule." width="100%">
 </picture>
+</a>
 
 ## Currently building
 
