@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-build-en-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-build-en-still-dark.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-build-en-still-light.webp">
-  <img src="assets/header-build-en-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Behind the name, lines of React source code turn into the Trello board they render, then a card called Your project is dragged into Building now." width="100%">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/header-name-en-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-name-en-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-name-en-still-light.webp">
+  <img src="assets/header-name-en-light.svg" alt="Nguyễn Tiến Tài, Full-Stack Software Engineer. Founder &amp; Tech Lead, Code Web Không Khó. Below the name, lines of React source code turn into the Trello board they render, then a card called Your project is dragged into Building now." width="100%">
 </picture>
 
 [Tiếng Việt](https://github.com/fdhhhdjd/fdhhhdjd/blob/main/README.vi.md) · [Website](https://codewebkhongkho.com/en) · [LinkedIn](https://linkedin.com/in/nguy%E1%BB%85n-ti%E1%BA%BFn-t%C3%A0i-787545213) · [TikTok](https://www.tiktok.com/@code.web.khng.kh) · [Facebook](https://www.facebook.com/codewebkhongkho) · [Email](mailto:nguyentientai10@gmail.com)
